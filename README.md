@@ -1,4 +1,4 @@
-# Hi, I'm Dasari Laxman (Lucky) 👋
+# Hi, I'm Dasari Laxman👋
 ### BIM Automation & Digital Construction Engineer | B.Tech Civil (2020) + 4 Yrs Software Engineering
 
 I bridge the gap between **Civil Engineering** and **code-driven workflow automation**. With 4 years of enterprise software engineering experience and a degree in Civil Engineering, I build **Revit API, Dynamo, and Python** tools that eliminate repetitive manual modeling, automate QA/QC model auditing, and streamline ISO 19650-aligned digital delivery.
