@@ -5,7 +5,7 @@ I bridge the gap between **Civil Engineering** and **code-driven workflow automa
 
 📍 **Bengaluru, India** | ✈️ **Open to relocate to Dubai / Abu Dhabi, UAE**  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/your-username)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-111827?style=flat&logo=githubpages)](https://your-README.md.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-111827?style=flat&logo=githubpages)](https://your-dasarilaxman.github.io)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat&logo=gmail)](mailto:dasarilaxman07@gmail.com)
 
 ---
